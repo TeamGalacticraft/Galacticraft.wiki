@@ -1,1 +1,1 @@
-Welcome to the Galacticraft-Fabric wiki!
+Welcome to the Galacticraft: Rewoven wiki!
