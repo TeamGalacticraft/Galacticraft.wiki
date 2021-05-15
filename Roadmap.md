@@ -1,4 +1,4 @@
-This roadmap outlines the development goals for **Galacticraft: Rewoven**.
+This roadmap outlines the development goals for **Galacticraft**.
 
 ## Public Alpha Release
 The first Public Alpha Release will be avaliable once basic survival gameplay features are complete.

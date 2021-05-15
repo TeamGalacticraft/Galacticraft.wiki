@@ -1,1 +1,1 @@
-Welcome to the Galacticraft: Rewoven wiki!
+Welcome to the Galacticraft wiki!
