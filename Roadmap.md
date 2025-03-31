@@ -4,7 +4,7 @@ This roadmap outlines the development goals for **Galacticraft**.
 The first Public Alpha Release will be avaliable once basic survival gameplay features are complete.
 
 These gameplay features are as follows:
-* Craftable tools, resources and compoents.
+* Craftable tools, resources and components.
 * Craftable rockets.
 * Rocket launch and land sequences.
 * Survival moon access.
